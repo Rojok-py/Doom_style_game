@@ -15,16 +15,6 @@ A retro DOOM-style first-person shooter built from scratch in Python using **Pyg
 - Python 3.10+
 - Pygame
 
-### Installation
-
-```bash
-git clone https://github.com/Rojok-py/DOOM-Raycaster.git
-cd DOOM-Raycaster
-pip install pygame
-```
-
----
-
 ## How to Play
 
 ### Singleplayer (quick test)
@@ -61,3 +51,5 @@ self.network = Network(self.player, "192.168.1.100")  # replace with server's IP
 - **Python 3** — core language
 - **Pygame** — rendering, input, window management
 - **Socket + Pickle** — lightweight TCP networking with serialized game state
+
+## Enjoy!
